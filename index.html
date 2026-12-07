@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A NeurIPS 2026 position paper on how capability and risk jointly shape the productivity of expert–LLM collaboration.">
+  <meta name="theme-color" content="#284a70">
+  <title>The Doubly Jagged Frontier · NeurIPS 2026</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead" id="top">
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Doubly Jagged Frontier</a>
+    <nav aria-label="Main"><a href="#findings">Findings</a><a href="#method">Method</a><a href="#paper">Paper</a></nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="intro">
+        <p class="eyebrow"><span></span> NeurIPS 2026 Position Paper</p>
+        <h1>The doubly<br>jagged frontier</h1>
+        <p class="dek">LLM productivity varies from task to task because <strong>capability and risk both vary.</strong></p>
+        <div class="actions">
+          <a class="button primary" href="https://openreview.net/forum?id=x1uym9PA9I">Read the paper</a>
+          <a class="button ghost" href="assets/neurips-poster.pdf">View the poster</a>
+        </div>
+        <p class="authors">Deepika Chawla, Gagandeep Singh, Elham Khorasani Buxton, Meicen Sun, Lav R. Varshney, Jeremy Riel, and Craig De Voto</p>
+      </div>
+      <section class="visual" aria-labelledby="explorer-title">
+        <div class="visual-head"><h2 id="explorer-title">Explore risk and reward</h2><span>Conceptual map</span></div>
+        <p class="visual-instructions" id="matrix-instructions">Select a cell to see what the combination means.</p>
+        <div class="matrix-layout">
+          <span class="axis-y">Potential reward</span>
+          <div class="matrix" role="group" aria-label="Risk and reward combinations" aria-describedby="matrix-instructions">
+            <span class="tick row-label">High</span>
+            <button class="cell favorable" data-risk="Low" data-reward="High" aria-label="Low risk, high reward" aria-pressed="false"></button>
+            <button class="cell selected" data-risk="Medium" data-reward="High" aria-label="Medium risk, high reward" aria-pressed="true"><span>Study’s<br>sweet spot</span></button>
+            <button class="cell elevated" data-risk="High" data-reward="High" aria-label="High risk, high reward" aria-pressed="false"></button>
+            <span class="tick row-label">Medium</span>
+            <button class="cell favorable" data-risk="Low" data-reward="Medium" aria-label="Low risk, medium reward" aria-pressed="false"></button>
+            <button class="cell middle" data-risk="Medium" data-reward="Medium" aria-label="Medium risk, medium reward" aria-pressed="false"></button>
+            <button class="cell elevated" data-risk="High" data-reward="Medium" aria-label="High risk, medium reward" aria-pressed="false"></button>
+            <span class="tick row-label">Low</span>
+            <button class="cell neutral" data-risk="Low" data-reward="Low" aria-label="Low risk, low reward" aria-pressed="false"></button>
+            <button class="cell middle" data-risk="Medium" data-reward="Low" aria-label="Medium risk, low reward" aria-pressed="false"></button>
+            <button class="cell elevated" data-risk="High" data-reward="Low" aria-label="High risk, low reward" aria-pressed="false"></button>
+            <span aria-hidden="true"></span><span class="tick">Low</span><span class="tick">Medium</span><span class="tick">High</span>
+            <span class="axis-x">Potential risk</span>
+          </div>
+        </div>
+        <div class="matrix-detail" aria-live="polite" aria-atomic="true">
+          <p id="matrix-title">High reward · Medium risk</p>
+          <p id="matrix-description">The study highlights this region as a promising starting point for expert–LLM collaboration, with meaningful potential savings and risks that still warrant oversight.</p>
+        </div>
+      </section>
+    </div>
+  </section>
+
+  <section class="findings wrap section" id="findings" aria-labelledby="findings-title">
+    <p class="eyebrow"><span></span> Findings</p>
+    <h2 id="findings-title">Risk varies more than reward across occupations.</h2>
+    <p class="section-dek">The same model can offer a very different trade-off depending on where people use it and what happens when the work goes wrong.</p>
+    <div class="comparison">
+      <article><span class="line warm"></span><h3>Information security engineers</h3><p>In this safety-critical role, the study finds that potential productivity gains can be offset by risk.</p></article>
+      <article><span class="line cool"></span><h3>Web developers</h3><p>In the study's ratings for web development, estimated gains often substantially exceed estimated risks.</p></article>
+    </div>
+  </section>
+
+  <section class="method section" id="method" aria-labelledby="method-title">
+    <div class="wrap method-grid">
+      <div>
+        <p class="eyebrow"><span></span> Method</p>
+        <h2 id="method-title">Start with tasks.<br>Then compare occupations.</h2>
+        <p class="section-dek">Six frontier LLMs rated tasks from O*NET computer occupations. Six human experts reviewed a subset. The study aggregated task ratings to compare occupations.</p>
+      </div>
+      <dl class="definitions">
+        <div><dt>Risk</dt><dd>Potential added harm to individuals, organizations, or society when experts use an LLM.</dd></div>
+        <div><dt>Reward</dt><dd>Potential time or cost savings at a fixed quality target, after accounting for expert oversight.</dd></div>
+      </dl>
+      <p class="scope">The analysis estimates risks and rewards from structured task ratings. Measuring realized gains and harms requires evidence from workplace deployments.</p>
+    </div>
+  </section>
+
+  <section class="paper section wrap" id="paper" aria-labelledby="paper-title">
+    <p class="eyebrow"><span></span> Paper &amp; citation</p>
+    <h2 id="paper-title">Risks Create a Jagged Frontier of LLM Productivity Gains Across Computer Occupations</h2>
+    <p class="section-dek">NeurIPS 2026 Position Paper Track</p>
+    <div class="actions">
+      <a class="button primary" href="https://openreview.net/forum?id=x1uym9PA9I">OpenReview</a>
+      <a class="button ghost" href="https://futuretech.mit.edu/publication/risks-create-a-jagged-frontier-of-llm-productivity-gains-across-computer-occupations">Project summary</a>
+      <a class="button ghost" href="assets/citation.bib" download>Download BibTeX</a>
+    </div>
+    <details class="reference">
+      <summary>View BibTeX</summary>
+      <pre id="bib">@inproceedings{chawla2026jagged,
+  title = {Risks Create a Jagged Frontier of {LLM} Productivity Gains Across Computer Occupations},
+  author = {Chawla, Deepika and Singh, Gagandeep and Khorasani Buxton, Elham and Sun, Meicen and Varshney, Lav R. and Riel, Jeremy and De Voto, Craig},
+  booktitle = {Advances in Neural Information Processing Systems},
+  year = {2026},
+  url = {https://openreview.net/forum?id=x1uym9PA9I}
+}</pre>
+      <button class="button ghost copy" id="copy-bib" type="button">Copy BibTeX</button>
+      <span role="status" id="copy-status"></span>
+    </details>
+  </section>
+</main>
+<footer><div class="wrap foot"><a class="brand" href="#top"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Doubly Jagged Frontier</a><span>NeurIPS 2026 · Position Paper Track</span></div></footer>
+</body>
+</html>
